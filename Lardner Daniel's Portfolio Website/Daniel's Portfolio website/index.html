@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lardner Daniel | Frontend Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Lardner Daniel, a frontend developer building modern, responsive and accessible websites with HTML, CSS and JavaScript."
+    />
+    <meta
+      name="keywords"
+      content="frontend developer, web developer, responsive websites, HTML, CSS, JavaScript, portfolio"
+    />
+    <meta name="theme-color" content="#0B1020" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Lardner Daniel | Frontend Developer" />
+    <meta
+      property="og:description"
+      content="Modern, responsive and engaging digital experiences built with clean code and thoughtful design."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Lardner Daniel | Frontend Developer" />
+    <meta name="twitter:description" content="Explore selected frontend projects, skills and ways to connect with Lardner Daniel." />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%237157F5'/%3E%3Cpath d='M13 10l-6 6 6 6M19 10l6 6-6 6' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="header" id="header">
+      <div class="scroll-progress" id="scrollProgress" aria-hidden="true"><span></span></div>
+      <div class="container header__in">
+        <a href="#home" class="logo" data-cfg="developer.name">Lardner Daniel</a>
+
+        <nav class="menu menu--desktop" aria-label="Main navigation">
+          <ul class="primary-navigation">
+            <li><a href="#home">Home</a></li>
+            <li>
+              <div class="nav-dropdown">
+                <a class="nav-dropdown__trigger" href="#about">About <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+                <ul class="nav-dropdown__panel">
+                  <li><a href="#about">About me</a></li>
+                  <li><a href="#journey">My journey</a></li>
+                  <li><a href="#skills">Skills</a></li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <div class="nav-dropdown">
+                <a class="nav-dropdown__trigger" href="#projects">Work <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+                <ul class="nav-dropdown__panel">
+                  <li><a href="#projects">Projects</a></li>
+                  <li><a href="#process">My process</a></li>
+                  <li><a href="#services">Services</a></li>
+                  <li></li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <div class="nav-dropdown">
+                <a class="nav-dropdown__trigger" href="#testimonials">Explore <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+                <ul class="nav-dropdown__panel">
+                  <li><a href="#testimonials">Testimonials</a></li>
+                  <li><a href="#faq">FAQ</a></li>
+                </ul>
+              </div>
+            </li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <details class="nav-mobile" id="mobileNavigation">
+          <summary class="burger" aria-label="Open navigation menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </summary>
+          <nav class="menu menu--mobile" id="mobileNavigationMenu" aria-label="Mobile navigation">
+            <ul class="mobile-navigation-list">
+              <li><a href="#home">Home</a></li>
+              <li>
+                <details class="mobile-nav-group">
+                  <summary>About <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+                  <ul>
+                    <li><a href="#about">About me</a></li>
+                    <li><a href="#journey">My journey</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                  </ul>
+                </details>
+              </li>
+              <li>
+                <details class="mobile-nav-group">
+                  <summary>Work <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+                  <ul>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#process">My process</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li></li>
+                  </ul>
+                </details>
+              </li>
+              <li>
+                <details class="mobile-nav-group">
+                  <summary>Explore <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+                  <ul>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                  </ul>
+                </details>
+              </li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+        </details>
+
+        <button
+          class="icon-btn"
+          id="themeToggleButton"
+          type="button"
+          aria-label="Switch to light theme"
+        >
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="home" class="hero" aria-labelledby="heroName">
+        <div class="hero__bg" aria-hidden="true">
+          <canvas id="heroParticleCanvas"></canvas>
+          <i class="blob b1"></i>
+          <i class="blob b2"></i>
+        </div>
+
+        <div class="container hero__in">
+          <div class="hero__text">
+            <p class="hero__greeting">Hello, I'm</p>
+            <h1 id="heroName" data-cfg="developer.name">Lardner Daniel</h1>
+            <p class="hero__role" data-cfg="developer.role">
+              Frontend Developer
+            </p>
+            <p class="typing" aria-hidden="true">
+              <span id="rotatingRoleText"></span><span class="caret"></span>
+            </p>
+            <p class="lead" data-cfg="developer.tagline"></p>
+            <ul class="hero__capabilities" aria-label="Core technologies">
+              <li><i class="fa-brands fa-html5" aria-hidden="true"></i> HTML</li>
+              <li><i class="fa-brands fa-css3-alt" aria-hidden="true"></i> CSS</li>
+              <li><i class="fa-brands fa-js" aria-hidden="true"></i> JavaScript</li>
+              <li><i class="fa-brands fa-react" aria-hidden="true"></i> React</li>
+              <li><i class="fa-solid fa-wind" aria-hidden="true"></i> Tailwind</li>
+            </ul>
+            <div class="row">
+              <a class="btn btn--primary" href="#projects"
+                >View My Projects
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a class="btn btn--ghost" href="#contact">Get In Touch</a>
+            </div>
+            <ul class="social" id="heroSocialLinks" aria-label="Social links"></ul>
+          </div>
+          <div class="hero__art">
+            <svg
+              viewBox="0 0 480 400"
+              role="img"
+              aria-label="Illustration of a code editor window surrounded by floating shapes"
+            >
+              <defs>
+                <linearGradient id="heroArtGradient" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#7157F5" />
+                  <stop offset="1" stop-color="#3285FF" />
+                </linearGradient>
+              </defs>
+              <circle cx="400" cy="70" r="46" fill="url(#heroArtGradient)" opacity=".85" />
+              <rect
+                x="30"
+                y="300"
+                width="70"
+                height="70"
+                rx="18"
+                fill="#FF9B54"
+                opacity=".9"
+                transform="rotate(-12 65 335)"
+              />
+              <rect
+                x="60"
+                y="50"
+                width="340"
+                height="270"
+                rx="20"
+                fill="#141B2D"
+                stroke="rgba(255,255,255,.14)"
+                stroke-width="2"
+              />
+              <rect
+                x="60"
+                y="50"
+                width="340"
+                height="44"
+                rx="20"
+                fill="#1B2440"
+              />
+              <rect x="60" y="76" width="340" height="18" fill="#1B2440" />
+              <circle cx="86" cy="72" r="6" fill="#FF6B6B" />
+              <circle cx="106" cy="72" r="6" fill="#FFC857" />
+              <circle cx="126" cy="72" r="6" fill="#4ADE80" />
+              <g stroke-linecap="round" stroke-width="10" fill="none">
+                <path d="M90 125h70" stroke="#7157F5" />
+                <path d="M172 125h110" stroke="#A1A9BC" opacity=".5" />
+                <path d="M110 155h120" stroke="#3285FF" />
+                <path d="M242 155h60" stroke="#FF9B54" />
+                <path d="M110 185h50" stroke="#A1A9BC" opacity=".5" />
+                <path d="M172 185h100" stroke="#7157F5" />
+                <path d="M110 215h140" stroke="#A1A9BC" opacity=".5" />
+                <path d="M90 245h40" stroke="#3285FF" />
+              </g>
+              <rect
+                x="290"
+                y="210"
+                width="150"
+                height="120"
+                rx="16"
+                fill="url(#heroArtGradient)"
+              />
+              <path
+                d="M335 245l-20 20 20 20M395 245l20 20-20 20M375 240l-20 50"
+                stroke="#fff"
+                stroke-width="7"
+                fill="none"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span class="chip c1" aria-hidden="true"
+              ><i class="fa-brands fa-html5"></i></span
+            ><span class="chip c2" aria-hidden="true"
+              ><i class="fa-brands fa-css3-alt"></i></span
+            ><span class="chip c3" aria-hidden="true"
+              ><i class="fa-brands fa-js"></i
+            ></span>
+          </div>
+        </div>
+      </section>
+
+      <section id="highlights" class="content-section content-section--compact reveal" aria-labelledby="highlightsHeading">
+        <div class="container">
+          <h2 class="visually-hidden" id="highlightsHeading">Development principles</h2>
+          <div class="grid4" id="highlightsGrid"></div>
+        </div>
+      </section>
+
+      <section id="about" class="content-section reveal" aria-labelledby="aboutHeading">
+        <div class="container split">
+          <figure class="about__fig">
+            <img
+              id="profileImage"
+              alt="Illustrated profile placeholder for Lardner Daniel"
+              width="420"
+              height="420"
+              loading="lazy"
+            />
+          </figure>
+          <div>
+            <h2 id="aboutHeading">About me</h2>
+            <div id="aboutCopy"></div>
+            <ul class="focus" id="focusAreas" aria-label="Areas of focus"></ul>
+            <a class="btn btn--primary" id="downloadCvButton" href="#" download>
+              <i class="fa-solid fa-download" aria-hidden="true"></i> Download
+              CV
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="journey" class="content-section content-section--alternate reveal" aria-labelledby="journeyHeading">
+        <div class="container">
+          <p class="section-kicker">Learning, building, improving</p>
+          <h2 id="journeyHeading">My development journey</h2>
+          <p class="muted section-intro">A practical path shaped by learning, hands-on projects and a steady focus on better user experiences.</p>
+          <ol class="journey-timeline">
+            <li class="journey-timeline__item">
+              <span class="journey-timeline__marker" aria-hidden="true"><i class="fa-solid fa-code"></i></span>
+              <div class="journey-timeline__content">
+                <span class="journey-timeline__step">01 · FOUNDATIONS</span>
+                <h3>Learning the building blocks</h3>
+                <p>Developing a strong foundation in semantic HTML, CSS layouts and JavaScript fundamentals.</p>
+              </div>
+            </li>
+            <li class="journey-timeline__item">
+              <span class="journey-timeline__marker" aria-hidden="true"><i class="fa-solid fa-laptop-code"></i></span>
+              <div class="journey-timeline__content">
+                <span class="journey-timeline__step">02 · PRACTICE</span>
+                <h3>Turning ideas into projects</h3>
+                <p>Applying those skills to practical interfaces, including this portfolio and the Echolade text-to-speech project.</p>
+              </div>
+            </li>
+            <li class="journey-timeline__item">
+              <span class="journey-timeline__marker" aria-hidden="true"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+              <div class="journey-timeline__content">
+                <span class="journey-timeline__step">03 · REFINEMENT</span>
+                <h3>Improving the details</h3>
+                <p>Continuing to strengthen responsive behavior, accessibility, performance and clean, maintainable code.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section
+        id="skills"
+        class="content-section content-section--alternate reveal"
+        aria-labelledby="skillsH"
+      >
+        <div class="container">
+          <p class="section-kicker">Tools I use and skills I am building</p>
+          <h2 id="skillsH">Skills and technologies</h2>
+          <p class="muted section-intro">A growing toolkit for building responsive, accessible and thoughtful web experiences.</p>
+          <div class="grid3" id="skillsGrid"></div>
+        </div>
+      </section>
+
+      <section id="projects" class="content-section reveal" aria-labelledby="projectsHeading">
+        <div class="container">
+          <p class="section-kicker">Selected work</p>
+          <h2 id="projectsHeading">Projects built with purpose</h2>
+          <p class="muted section-intro">A closer look at the ideas, interfaces and details behind selected work.</p>
+          <div
+            class="project-filters"
+            id="projectFilters"
+            role="group"
+            aria-label="Filter projects"
+          ></div>
+          <div class="grid3" id="projectsGrid"></div>
+        </div>
+      </section>
+
+      <section id="process" class="content-section content-section--alternate reveal">
+        <div class="container">
+          <h2 class="reveal">How I build</h2>
+          <ol class="process-steps">
+            <li class="reveal">
+              <h3>Understanding</h3>
+              <p>Understand the project requirements and intended users.</p>
+            </li>
+            <li class="reveal">
+              <h3>Planning</h3>
+              <p>Organize the content, structure and interface.</p>
+            </li>
+            <li class="reveal">
+              <h3>Design</h3>
+              <p>Develop a clean and consistent visual direction.</p>
+            </li>
+            <li class="reveal">
+              <h3>Development</h3>
+              <p>
+                Build the interface using appropriate frontend technologies.
+              </p>
+            </li>
+            <li class="reveal">
+              <h3>Testing</h3>
+              <p>
+                Check responsiveness, accessibility, functionality and browser
+                compatibility.
+              </p>
+            </li>
+            <li class="reveal">
+              <h3>Launch</h3>
+              <p>Deployment, handover and support after going live.</p>
+            </li>
+            <li class="reveal">
+              <h3>Improvement</h3>
+              <p>Refine the experience based on testing and feedback.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="services" class="content-section content-section--alternate reveal" aria-labelledby="servicesHeading">
+        <div class="container">
+          <p class="section-kicker">Ways I can contribute</p>
+          <h2 id="servicesHeading">Services</h2>
+          <p class="muted section-intro">Practical frontend support for clear, responsive and user-friendly websites.</p>
+          <div class="grid3" id="serviceGrid"></div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="content-section reveal" aria-labelledby="testimonialsHeading">
+        <div class="container">
+          <p class="section-kicker">Thoughtful collaboration</p>
+          <h2 id="testimonialsHeading">Kind words</h2>
+          <p class="muted section-intro">
+            Feedback from people I've had the opportunity to work with.
+          </p>
+          <div id="testimonialCarouselContainer"></div>
+        </div>
+      </section>
+
+      <section id="faq" class="content-section content-section--alternate reveal" aria-labelledby="faqHeading">
+        <div class="container">
+          <h2 id="faqHeading">Frequently Asked Questions</h2>
+          <p class="muted section-intro">A few useful details about my services and how to get started.</p>
+          <div class="faq-list" data-faq-accordion>
+<article class="faq-item">
+  <h3 class="faq-item__heading">
+    <button class="faq-question" id="homeFaqQ1" type="button" aria-expanded="false" aria-controls="homeFaqA1">
+      <span>What kind of websites do you build?</span><i class="fa-solid fa-plus" aria-hidden="true"></i>
+    </button>
+  </h3>
+  <div class="faq-answer" id="homeFaqA1" role="region" aria-labelledby="homeFaqQ1" inert>
+    <div class="faq-answer__inner"><p>I focus on responsive websites, frontend interfaces, landing pages, website redesigns, maintenance and turning finished designs into working web experiences.</p></div>
+  </div>
+</article>
+<article class="faq-item">
+  <h3 class="faq-item__heading">
+    <button class="faq-question" id="homeFaqQ2" type="button" aria-expanded="false" aria-controls="homeFaqA2">
+      <span>Which technologies do you work with?</span><i class="fa-solid fa-plus" aria-hidden="true"></i>
+    </button>
+  </h3>
+  <div class="faq-answer" id="homeFaqA2" role="region" aria-labelledby="homeFaqQ2" inert>
+    <div class="faq-answer__inner"><p>My portfolio work is built around HTML, CSS and JavaScript. React.js and Tailwind CSS are also included in my skills list. The current portfolio itself uses vanilla HTML, CSS and JavaScript; React.js and Tailwind CSS are not used to build this website.</p></div>
+  </div>
+</article>
+<article class="faq-item">
+  <h3 class="faq-item__heading">
+    <button class="faq-question" id="homeFaqQ4" type="button" aria-expanded="false" aria-controls="homeFaqA4">
+      <span>How does a project usually begin?</span><i class="fa-solid fa-plus" aria-hidden="true"></i>
+    </button>
+  </h3>
+  <div class="faq-answer" id="homeFaqA4" role="region" aria-labelledby="homeFaqQ4" inert>
+    <div class="faq-answer__inner"><p>It begins with a conversation about the goal, intended users, content, required pages and any reference designs. From there, the work can be planned and scoped before development starts.</p></div>
+  </div>
+</article>
+<article class="faq-item">
+  <h3 class="faq-item__heading">
+    <button class="faq-question" id="homeFaqQ5" type="button" aria-expanded="false" aria-controls="homeFaqA5">
+      <span>How can I request a project or collaboration?</span><i class="fa-solid fa-plus" aria-hidden="true"></i>
+    </button>
+  </h3>
+  <div class="faq-answer" id="homeFaqA5" role="region" aria-labelledby="homeFaqQ5" inert>
+    <div class="faq-answer__inner"><p>Use the contact details in the <a href="#contact">contact section</a> to send an email or start a WhatsApp conversation. Include a short description of what you need.</p></div>
+  </div>
+</article>
+</div>
+          <a class="btn btn--ghost faq-more" href="faq.html">View the FAQ page <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </section>
+
+      <section
+        id="contact"
+        class="content-section content-section--alternate reveal"
+        aria-labelledby="contactH"
+      >
+        <div class="container">
+          <h2 id="contactH">Let's Build Something Great Together</h2>
+          <p class="muted section-intro">
+            Have an idea, project or opportunity? Let's connect.
+          </p>
+          <div class="split split--top">
+            <div class="stack" id="contactDetails"></div>
+            <form id="contactForm" class="card form" novalidate>
+              <div class="field">
+                <label for="contactName">Full name</label
+                ><input id="contactName" name="name" required autocomplete="name" />
+                <p class="err" id="contactNameError"></p>
+              </div>
+              <div class="field">
+                <label for="contactEmail">Email address</label
+                ><input
+                  id="contactEmail"
+                  name="email"
+                  type="email"
+                  required
+                  autocomplete="email"
+                />
+                <p class="err" id="contactEmailError"></p>
+              </div>
+              <div class="field">
+                <label for="contactSubject">Subject</label
+                ><input id="contactSubject" name="subject" required />
+                <p class="err" id="contactSubjectError"></p>
+              </div>
+              <div class="field">
+                <label for="contactMessage">Message</label
+                ><textarea
+                  id="contactMessage"
+                  name="message"
+                  rows="5"
+                  required
+                ></textarea>
+                <p class="err" id="contactMessageError"></p>
+              </div>
+              <button class="btn btn--primary" type="submit" id="sendMessageButton">
+                <span class="spin" aria-hidden="true"></span
+                ><span id="sendMessageLabel">Send message</span>
+              </button>
+              <p id="formStatus" class="status" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="site-footer__brand">
+          <a href="#home" class="logo" data-cfg="developer.name">Lardner Daniel</a>
+          <p class="muted" data-cfg="developer.footer"></p>
+        </div>
+        <nav class="site-footer__group" aria-label="Internal links">
+          <h3 class="site-footer__title">Internal Links</h3>
+          <ul class="site-footer__links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <nav class="site-footer__group" aria-label="External pages">
+          <h3 class="site-footer__title">External Pages</h3>
+          <ul class="site-footer__links">
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-and-conditions.html">Terms and Conditions</a></li>
+          </ul>
+        </nav>
+        <ul class="social site-footer__social" id="footerSocialLinks" aria-label="Social links"></ul>
+        <p class="muted site-footer__copyright">
+          &copy; <span id="currentYear"></span>
+          <span data-cfg="developer.name"></span>. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- To top button -->
+    <button
+      id="backToTopButton"
+      class="back-to-top"
+      type="button"
+      aria-label="Back to top"
+      hidden
+    >
+      <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <div
+      class="modal"
+      id="caseStudyDialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="caseStudyTitle"
+      hidden
+    >
+      <div class="modal__box">
+        <button
+          class="icon-btn modal__x"
+          id="closeCaseStudyButton"
+          type="button"
+          aria-label="Close project details"
+        >
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+        <p class="section-kicker">PROJECT CASE STUDY</p>
+        <h3 id="caseStudyTitle"></h3>
+        <img class="case-study__image" id="caseStudyImage" alt="" width="900" height="560" loading="lazy" />
+        <p id="caseStudyDescription" class="case-study__overview"></p>
+        <div class="case-study__section">
+          <h4>Design focus</h4>
+          <p id="caseStudyFocus" class="muted"></p>
+        </div>
+        <div class="case-study__section">
+          <h4>Key features</h4>
+          <ul id="caseStudyFeatures" class="case-study__features"></ul>
+        </div>
+        <div class="case-study__section">
+          <h4>Technology</h4>
+          <div class="technology-tags" id="caseStudyTechnologies"></div>
+        </div>
+        <div class="row" id="caseStudyLinks"></div>
+      </div>
+    </div>
+    <script src="js/faq.js" defer></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
